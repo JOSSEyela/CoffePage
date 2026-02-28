@@ -1,16 +1,52 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#  Simple Coffee Listing
 
-Currently, two official plugins are available:
+Proyecto frontend desarrollado con React + Vite, basado en el challenge de devChallenges, que consume una API externa y muestra un catálogo de cafés con filtros y diseño responsive.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+# Demo del challenge
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://devchallenges.io/challenge/simple-coffee-listing
 
-## Expanding the ESLint configuration
+## Integrantes
+Josse Daniel Yela Ordoñez
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+##  Capturas
+
+# Vista Desktop
+
+![Desktop](./ScreenShots/Desktop.png)
+
+# Vista Mobile
+
+![Mobile](./ScreenShots/mobil.png)
+
+
+
+---
+
+## Tecnologías
+
+-  React
+-  Vite
+-  CSS puro
+-  Fetch API
+-  Arquitectura por componentes
+
+---
+
+## Instalacion y Ejecucion
+
+1. Clonar el repositorio localmente
+- https://github.com/JOSSEyela/CoffePage.git
+2. Instalar dependencias 
+- npm install
+3. Ejecutar en desarrollo 
+- npm run dev
+4. Build de producción
+- npm run build
+5. API utilizada
+- https://raw.githubusercontent.com/devchallenges-io/curriculum/refs/heads/main/4-frontend-libaries/challenges/group_1/data/simple-coffee-listing-data.json
