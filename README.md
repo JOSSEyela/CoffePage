@@ -48,5 +48,5 @@ Josse Daniel Yela Ordoñez
 - npm run dev
 4. Build de producción
 - npm run build
-5. API utilizada
+## API utilizada
 - https://raw.githubusercontent.com/devchallenges-io/curriculum/refs/heads/main/4-frontend-libaries/challenges/group_1/data/simple-coffee-listing-data.json
